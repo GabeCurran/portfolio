@@ -96,7 +96,7 @@ export default function KappaAuthPrivacyPage() {
         <section>
           <h2 className="text-xl font-semibold">Contact</h2>
           <p className="mt-2">
-            Questions about this statement: gabecurran01@gmail.com
+            Questions about this statement: gabe@gabecurran.com
           </p>
         </section>
       </div>
